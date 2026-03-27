@@ -30,7 +30,6 @@ uv pip install pytest-elastic-reporter
 ## Usage
 
 ```bash
-# Or pass everything via CLI
 pytest --es-url http://elastic-cluster:9200 \
        --es-index pytest-results \
        --api-project my-app-tests \
